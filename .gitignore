@@ -1,0 +1,27 @@
+# --- Patient data must never be committed ---------------------------------------
+# All data files are ignored; only the package resources and the synthetic example
+# are allowed back in below.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.parquet
+*.zip
+*.sav
+data/
+results/
+outputs/
+!src/reuma_prediction/resources/*.csv
+!examples/synthetic_*.csv
+!docs/*.csv
+
+# Python / notebooks
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+notebooks/tutorial_output/

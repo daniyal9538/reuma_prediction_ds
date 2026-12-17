@@ -1,0 +1,25 @@
+{
+  "target": "exist_IRD",
+  "label_column": "T0_T0b_IRD",
+  "excluded_if": null,
+  "description": "existing inflammatory rheumatic disease (T0/T0b)",
+  "n_train": 14653,
+  "n_positive": 2109,
+  "prevalence": 0.14392957073636797,
+  "n_features": 373,
+  "model_params": {
+    "random_state": 42,
+    "sampling_strategy": "majority",
+    "n_estimators": 26
+  },
+  "calibration": "prefit",
+  "trained_on": "2026-12-17",
+  "training_data": "all_data_exist.csv, existdia_extesting.csv",
+  "versions": {
+    "reuma_prediction": "0.1.0",
+    "scikit-learn": "1.7.1",
+    "imbalanced-learn": "0.14.0",
+    "pandas": "2.3.1",
+    "numpy": "2.2.6"
+  }
+}

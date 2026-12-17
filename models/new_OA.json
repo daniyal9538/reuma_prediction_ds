@@ -1,0 +1,25 @@
+{
+  "target": "new_OA",
+  "label_column": "new_OA",
+  "excluded_if": "T0_T0b_OA",
+  "description": "new osteoarthritis diagnosis (T1-T3)",
+  "n_train": 9420,
+  "n_positive": 1156,
+  "prevalence": 0.1227176220806794,
+  "n_features": 373,
+  "model_params": {
+    "random_state": 42,
+    "sampling_strategy": "majority",
+    "n_estimators": 26
+  },
+  "calibration": "prefit",
+  "trained_on": "2026-12-17",
+  "training_data": "all_data.csv, external_vil_set10012024.csv",
+  "versions": {
+    "reuma_prediction": "0.1.0",
+    "scikit-learn": "1.7.1",
+    "imbalanced-learn": "0.14.0",
+    "pandas": "2.3.1",
+    "numpy": "2.2.6"
+  }
+}
